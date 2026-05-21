@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* ⚡ Custom Tailwind v4 Engine Rule for Data/Class Attribute Selection */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand Luxury Palette Definitions */
+  --color-brand-50: #fdf8f2;
+  --color-brand-500: #d97706;
+  --color-brand-600: #b45309;
+  --color-brand-950: #030712;
+
+  --color-luxury-900: #0b0f19;
+  --color-luxury-950: #030712;
+  
+  --color-nicheDark-900: #090d16;
+  --color-nicheDark-950: #02040a;
+  
+  --color-dashDark-900: #090d16;
+  --color-dashDark-950: #02040a;
+
+  /* Typography Configuration Mappings */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+/* Base Core Layout Adjustments & Reset Polish */
+@layer base {
+  body {
+    @apply text-slate-900 bg-slate-50 dark:text-slate-100 dark:bg-luxury-950 font-sans antialiased transition-colors duration-300;
+  }
+  
+  /* Seamless dark mode handling for modern structural headers */
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-slate-900 dark:text-white font-serif tracking-tight transition-colors duration-300;
+  }
+  
+  /* Ensure clean legibility for inline context links across both frames */
+  a {
+    @apply text-slate-600 dark:text-slate-300 hover:text-brand-500 dark:hover:text-brand-500 transition-colors duration-200;
+  }
+
+  /* Custom input field style normalization framework (For login, contacts, register forms) */
+  input, textarea, select {
+    @apply bg-white dark:bg-luxury-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white rounded-xl focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all outline-none;
+  }
+
+  /* Smooth scrollbar styling context matching our layout profile */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-50 dark:bg-luxury-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 dark:bg-slate-800 rounded-full hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors;
+  }
+}
+
+/* Custom Helper Utilities Utility Layer */
+@layer utilities {
+  .backdrop-blur-md {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Pads | Blog Details | The Clean Handover Protocol</title>
+    <meta name="description" content="Read our in-depth editorial guide reviewing structural estate automation settings and complex companion handling schemas before handler deployment.">
+    
+     <script>
+    if (
+        localStorage.getItem('stackly-premium-theme') === 'dark' ||
+        (
+            !localStorage.getItem('stackly-premium-theme') &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+        )
+    ) {
+        document.documentElement.classList.add('dark');
+    } else {
+        document.documentElement.classList.remove('dark');
+    }
+</script>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="bg-slate-50 dark:bg-luxury-950 text-slate-900 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 bg-white dark:bg-luxury-900 p-4 rounded-2xl shadow-2xl border border-slate-200/80 dark:border-slate-800/80">
+        <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 block text-center border-b border-slate-100 dark:border-slate-800 pb-1">Review Suite</span>
+
+        <button onclick="toggleSystemLayoutDirection()" id="direction-toggle-btn" class="px-3 py-2 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-mono font-bold hover:text-brand-500 transition-colors">
+            LTR Mode
+        </button>
+    </div>
+
+    <header class="sticky top-0 z-40 w-full border-b border-slate-200/60 dark:border-slate-800/60 bg-white/80 dark:bg-luxury-950/80 backdrop-blur-md">
+        <div class="mx-auto flex h-24 max-w-7xl items-center justify-between px-6 lg:px-8">
+            <div class="flex items-center gap-2">
+                <a href="index.html" class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white font-sans">
+                    Paws<span class="text-brand-500">&</span>Pads<span class="text-brand-500">.</span>
+                </a>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-10 text-xs font-bold tracking-widest uppercase text-slate-500 dark:text-slate-400">
+                <div class="relative group py-2">
+                    <a href="index.html" class="hover:text-brand-500 flex items-center gap-1">Care Variants <span class="text-[10px]">&darr;</span></a>
+                    <div class="absolute top-full left-0 hidden group-hover:block bg-white dark:bg-luxury-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3 w-56 shadow-xl space-y-1">
+                        <a href="index.html" class="block px-4 py-2 text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-950 rounded-xl transition-all">01. Boutique Marketplace</a>
+                        <a href="index-niche.html" class="block px-4 py-2 text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-950 rounded-xl transition-all">02. Sitter Registry Portal</a>
+                    </div>
+                </div>
+                <a href="about.html" class="hover:text-brand-500 transition-colors">The Experience</a>
+                <a href="services.html" class="hover:text-brand-500 transition-colors">Services</a>
+                <a href="blog.html" class="hover:text-brand-500 transition-colors">Editorial Journal</a>
+                <a href="contact.html" class="hover:text-brand-500 transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-6">
+                <a href="pricing.html" class="text-xs font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400 hover:text-brand-500 transition-colors">Tariffs</a>
+            </div>
+
+            <div class="flex items-center gap-4 md:hidden">
+                <button onclick="toggleMobileMenuDrawer()" class="p-2.5 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 rounded-xl hover:text-brand-500 transition-all focus:outline-none" aria-label="Toggle Navigation Tray">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-16 6h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu-drawer" class="hidden absolute left-0 right-0 top-full z-50 w-full bg-white dark:bg-luxury-900 border-b border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4 shadow-2xl transition-all duration-200">
+            <span class="text-[9px] font-mono font-bold tracking-[0.2em] text-slate-400 uppercase border-b border-slate-100 dark:border-slate-800 pb-2">// Editorial View</span>
+            <a href="index.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">01. Boutique Marketplace</a>
+            <a href="index-niche.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">02. Sitter Registry Portal</a>
+            <hr class="border-slate-200/60 dark:border-slate-800/60">
+            <a href="about.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">The Experience</a>
+            <a href="services.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Services Directory</a>
+            <a href="blog.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Editorial Journal</a>
+            <a href="contact.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Contact</a>
+            <a href="pricing.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Tariff Plans</a>
+            <hr class="border-slate-200/60 dark:border-slate-800/60">
+        </div>
+    </header>
+
+    <main class="py-16 mx-auto max-w-7xl px-6 lg:px-8">
+        
+        <div class="max-w-4xl mb-12">
+            <div class="flex gap-4 text-[10px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase items-center">
+                <span class="text-brand-500">Estate Protocols</span>
+                <span>&bull;</span>
+                <span>May 14, 2026</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-5xl font-light tracking-tight text-slate-900 dark:text-white mt-4 leading-tight">
+                The Clean Handover: Home Checklist Before Sitter Deployment
+            </h1>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            
+            <article class="lg:col-span-8 space-y-8">
+                <div class="h-96 w-full rounded-[2.5rem] bg-cover bg-center border border-slate-200 dark:border-slate-800 shadow-sm" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80');"></div>
+                
+                <div class="bg-white dark:bg-luxury-900 p-8 sm:p-10 rounded-[2.5rem] border border-slate-200/80 dark:border-slate-800/80 text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-light leading-relaxed space-y-6 shadow-sm">
+                    <p>
+                        Preparing your residential infrastructure for an extended absence requires more than locking entry paths. For homeowners deploying five-star handlers to look after architectural estates, establishing a seamless protocol data log ensures property security patterns and companion comfort metrics continue uninterrupted.
+                    </p>
+                    
+                    <h3 class="font-serif text-xl font-normal text-slate-900 dark:text-white pt-4">1. Smart Home Automation Overrides</h3>
+                    <p>
+                        Before departure windows commence, configure custom guest clearance tags for your structural security controls. Provide the incoming specialist with explicit access matrices covering climate parameters, pool automated cycles, and automated botanical irrigation overrides. This step avoids accidental boundary faults inside monitoring frameworks.
+                    </p>
+
+                    <blockquote class="border-l-4 border-brand-500 bg-slate-50 dark:bg-luxury-950 p-6 rounded-r-2xl font-serif text-sm text-slate-800 dark:text-slate-200 italic leading-relaxed font-light my-6">
+                        "A semantic handover doesn't simply secure properties—it creates an accounting record that keeps home insurance rules fully compliant globally."
+                    </blockquote>
+
+                    <h3 class="font-serif text-xl font-normal text-slate-900 dark:text-white pt-4">2. Companion Dietary & Medical Vectors</h3>
+                    <p>
+                        Compile an explicit medical history index. This file must map exact measurement metric allocations for custom senior prescriptions, specific raw nutrient schedules, and local fallback triage numbers. Label everything inside dedicated dry-storage bins to ensure clear handover instructions for your clinical specialist.
+                    </p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-luxury-900 p-6 sm:p-8 rounded-[2rem] border border-slate-200/60 dark:border-slate-800/60 flex flex-col sm:flex-row items-center gap-6">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&h=150&q=80" alt="Clara Sterling" class="w-16 h-16 rounded-full object-cover ring-2 ring-brand-500/20 shadow-inner">
+                    <div class="text-center sm:text-left">
+                        <h4 class="font-serif text-lg font-medium text-slate-900 dark:text-white">Written by Clara Sterling</h4>
+                        <p class="text-[10px] font-bold text-brand-500 uppercase tracking-widest mt-0.5">Head of Estate Operations</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light mt-3 leading-relaxed">
+                            Curation strategist advising network parameters on residential compliance, risk metrics, and white-glove handler deployments.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <aside class="lg:col-span-4 space-y-8 lg:sticky lg:top-28">
+                
+                <div class="bg-white dark:bg-luxury-900 p-6 rounded-[2rem] border border-slate-200/80 dark:border-slate-800/80 shadow-sm space-y-3">
+                    <h4 class="text-[10px] font-mono font-bold tracking-[0.2em] text-slate-400 uppercase">// QUERY JOURNAL</h4>
+                    <form action="blog.html" method="GET" class="relative">
+                        <input type="text" placeholder="Search archive parameters..." class="w-full bg-slate-50 dark:bg-luxury-950 border border-slate-200 dark:border-slate-800 rounded-xl p-3.5 text-xs outline-none focus:border-brand-500 text-slate-900 dark:text-white">
+                    </form>
+                </div>
+
+                <div class="bg-white dark:bg-luxury-900 p-6 rounded-[2rem] border border-slate-200/80 dark:border-slate-800/80 shadow-sm space-y-4">
+                    <h4 class="text-[10px] font-mono font-bold tracking-[0.2em] text-slate-400 uppercase">// TRENDING INTEL</h4>
+                    <ul class="space-y-3 text-xs font-light text-slate-600 dark:text-slate-400 divide-y divide-slate-100 dark:divide-slate-800/60">
+                        <li class="pt-3 first:pt-0">
+                            <a href="#" class="hover:text-brand-500 transition-colors font-serif text-sm block font-medium text-slate-900 dark:text-white leading-snug">
+                                Managing Complex Ingestion Rules for Senior Canines
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="hover:text-brand-500 transition-colors font-serif text-sm block font-medium text-slate-900 dark:text-white leading-snug">
+                                Feline Domain Settings: Protecting Smart Property Assets
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="hover:text-brand-500 transition-colors font-serif text-sm block font-medium text-slate-900 dark:text-white leading-snug">
+                                Escrow Gateway Guidelines for Continuous Coverage
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-slate-900 via-luxury-900 to-luxury-950 text-white p-8 rounded-[2rem] border border-slate-800 shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-brand-500/10 rounded-full blur-2xl pointer-events-none"></div>
+                    <span class="text-[9px] font-mono tracking-widest text-brand-500 uppercase font-bold block">// SECURE DEPLOYMENT</span>
+                    <h4 class="font-serif text-2xl font-light mt-4 mb-2 leading-tight text-white">Require Professional Care Curation?</h4>
+                    <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+                        Access our vetted collective registry to secure background-screened specialists.
+                    </p>
+                    <a href="services.html" class="w-full text-center block bg-white text-luxury-950 hover:bg-brand-500 hover:text-white font-bold py-3.5 rounded-xl text-xs tracking-widest uppercase transition-all duration-300 shadow-md">
+                        Review Sitters Matrix
+                    </a>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-200/60 dark:border-slate-800/60 bg-white dark:bg-luxury-950 pt-16 pb-12 text-xs font-sans tracking-wide transition-colors duration-300">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-200/60 dark:border-slate-800/60">
+                <div class="md:col-span-4 space-y-4">
+                    <a href="index.html" class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white font-sans">
+                        Paws<span class="text-brand-500">&</span>Pads<span class="text-brand-500">.</span>
+                    </a>
+                    <p class="text-slate-500 dark:text-slate-400 font-light leading-relaxed max-w-sm">
+                        An elite, semantic multipurpose framework engineered to streamline conversion-optimized house sitting and pet boarding allocations.
+                    </p>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Variants</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="index.html" class="hover:text-brand-500 transition-colors">Boutique Landing</a></li>
+                        <li><a href="index-niche.html" class="hover:text-brand-500 transition-colors">Sitter Portal</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Company</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="about.html" class="hover:text-brand-500 transition-colors">The Experience</a></li>
+                        <li><a href="services.html" class="hover:text-brand-500 transition-colors">Core Services</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Utility Gates</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="login.html" class="hover:text-brand-500 transition-colors">Identity Gate</a></li>
+                        <li><a href="404.html" class="hover:text-brand-500 transition-colors">404 Loop</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Control Desk</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="admin-dashboard.html" class="inline-block text-[11px] font-bold tracking-wider uppercase text-brand-500 transition-colors">Admin Console &rarr;</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-400 dark:text-slate-600 font-mono text-[11px] tracking-wider">
+                <p>&copy; 2026 Paws & Pads Network Layer. Verified Security Escrows Complete.</p>
+                <p class="uppercase font-semibold text-[10px] tracking-[0.15em] text-slate-300 dark:text-slate-700">PCI-DSS Secure Escrows &bull; W3C Markup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

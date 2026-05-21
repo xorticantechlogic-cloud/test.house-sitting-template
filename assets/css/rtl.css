@@ -1,0 +1,21 @@
+/* ==========================================================================
+   STACKLY MULTIPURPOSE CSS FRAMEWORK - RTL ORIENTATION UTILITIES
+   ========================================================================== */
+
+[dir="rtl"] {
+    font-family: 'Plus Jakarta Sans', sans-serif; /* Fallback for Arabic custom mappings */
+}
+
+[dir="rtl"] .flex-row-reverse-rtl {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .text-right-rtl {
+    text-align: right;
+}
+
+[dir="rtl"] .btn-premium i {
+    margin-right: 0;
+    margin-left: 0.5rem;
+    transform: scaleX(-1);
+}

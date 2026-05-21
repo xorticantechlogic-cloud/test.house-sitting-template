@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="h-full scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Pads | Secure Identity Access Hub</title>
+    <meta name="description" content="Securely access your boutique property oversight parameters and encrypted message streams.">
+    
+    <script>
+    if (
+        localStorage.getItem('stackly-premium-theme') === 'dark' ||
+        (
+            !localStorage.getItem('stackly-premium-theme') &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+        )
+    ) {
+        document.documentElement.classList.add('dark');
+    } else {
+        document.documentElement.classList.remove('dark');
+    }
+</script>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="bg-slate-100 dark:bg-luxury-950 text-slate-900 dark:text-slate-100 h-full flex flex-col items-center justify-center p-6 antialiased font-sans transition-colors duration-300">
+
+    <div class="max-w-md w-full bg-slate-900 border border-slate-800 rounded-[2.5rem] p-8 sm:p-12 shadow-2xl space-y-8 relative overflow-hidden group text-white">
+        <div class="absolute -top-24 -right-24 w-48 h-48 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="text-center space-y-2">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tight text-white block">
+                Paws<span class="text-brand-500">&</span>Pads<span class="text-brand-500">.</span>
+            </a>
+            <h1 class="text-xl font-light font-serif tracking-wide text-white pt-2">Welcome to Core Access</h1>
+            <p class="text-xs text-slate-500 font-light">Input secure operational credentials to bridge authentication portals.</p>
+        </div>
+
+        <form action="admin-dashboard.html" method="GET" class="space-y-6">
+            
+            <div class="relative z-0 w-full group">
+                <input type="email" name="user_email" id="user_email" required placeholder=" " 
+                    class="block py-4 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-slate-800 appearance-none focus:outline-none focus:ring-0 focus:border-brand-500 peer tracking-wide font-light transition-colors" />
+                <label for="user_email" 
+                    class="peer-focus:font-medium absolute text-xs text-slate-500 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-brand-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 uppercase font-mono tracking-widest text-[9px] font-bold">
+                    Corporate Email Address
+                </label>
+            </div>
+
+            <div class="relative z-0 w-full group">
+                <input type="password" name="user_password" id="user_password" required placeholder=" " 
+                    class="block py-4 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-slate-800 appearance-none focus:outline-none focus:ring-0 focus:border-brand-500 peer tracking-wide font-light transition-colors" />
+                <label for="user_password" 
+                    class="peer-focus:font-medium absolute text-xs text-slate-500 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-brand-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 uppercase font-mono tracking-widest text-[9px] font-bold">
+                    Cryptographic Passphrase
+                </label>
+            </div>
+            
+            <div class="flex items-center justify-between text-[11px] text-slate-500 font-light">
+                <label class="flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" class="rounded border-slate-800 bg-transparent text-brand-500 focus:ring-0"> Hold Session state</label>
+                <a href="#" class="hover:text-brand-500 transition-colors">Forgotten Key?</a>
+            </div>
+
+            <button type="submit" class="w-full relative inline-flex items-center justify-center p-4 px-6 py-4 overflow-hidden text-xs font-bold uppercase tracking-widest text-white transition duration-300 ease-out bg-brand-500 rounded-xl shadow-xl hover:bg-brand-600 active:scale-[0.98]">
+                Authorize Node Session &rarr;
+            </button>
+        </form>
+
+        <hr class="border-slate-800/60 my-2">
+        
+        <p class="text-center text-[11px] text-slate-500 font-light">
+            Lacking verified structural network access credentials? <br>
+            <a href="register.html" class="text-brand-500 font-bold hover:underline block mt-2 tracking-wider uppercase text-[10px]">Create Sitter Account Matrix Node</a>
+        </p>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

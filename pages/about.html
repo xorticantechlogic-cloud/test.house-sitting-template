@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Pads | Our Legacy, Mission & Elite Care Collective</title>
+    <meta name="description" content="Discover the foundational values, historic timeline, and background-vetted specialists behind our premium house sitting network.">
+    
+     <script>
+    if (
+        localStorage.getItem('stackly-premium-theme') === 'dark' ||
+        (
+            !localStorage.getItem('stackly-premium-theme') &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+        )
+    ) {
+        document.documentElement.classList.add('dark');
+    } else {
+        document.documentElement.classList.remove('dark');
+    }
+</script>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="bg-slate-50 dark:bg-luxury-950 text-slate-900 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 bg-white dark:bg-luxury-900 p-4 rounded-2xl shadow-2xl border border-slate-200/80 dark:border-slate-800/80">
+        <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 block text-center border-b border-slate-100 dark:border-slate-800 pb-1">Review Suite</span>
+        <button onclick="toggleSystemLayoutDirection()" id="direction-toggle-btn" class="px-3 py-2 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-mono font-bold hover:text-brand-500 transition-colors">
+            LTR Mode
+        </button>
+    </div>
+
+    <header class="sticky top-0 z-40 w-full border-b border-slate-200/60 dark:border-slate-800/60 bg-white/80 dark:bg-luxury-950/80 backdrop-blur-md">
+        <div class="mx-auto flex h-24 max-w-7xl items-center justify-between px-6 lg:px-8">
+            <div class="flex items-center gap-2">
+                <a href="index.html" class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white font-sans">
+                    Paws<span class="text-brand-500">&</span>Pads<span class="text-brand-500">.</span>
+                </a>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-10 text-xs font-bold tracking-widest uppercase text-slate-500 dark:text-slate-400">
+                <div class="relative group py-2">
+                    <a href="index.html" class="hover:text-brand-500 flex items-center gap-1">Care Variants <span class="text-[10px]">&darr;</span></a>
+                    <div class="absolute top-full left-0 hidden group-hover:block bg-white dark:bg-luxury-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3 w-56 shadow-xl space-y-1">
+                        <a href="index.html" class="block px-4 py-2 text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-950 rounded-xl transition-all">01. Boutique Marketplace</a>
+                        <a href="index-niche.html" class="block px-4 py-2 text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-950 rounded-xl transition-all">02. Sitter Registry Portal</a>
+                    </div>
+                </div>
+                <a href="about.html" class="text-brand-500 transition-colors">The Experience</a>
+                <a href="services.html" class="hover:text-brand-500 transition-colors">Services</a>
+                <a href="blog.html" class="hover:text-brand-500 transition-colors">Editorial Journal</a>
+                <a href="contact.html" class="hover:text-brand-500 transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-6">
+                <a href="pricing.html" class="text-xs font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400 hover:text-brand-500 transition-colors">Tariffs</a>
+            </div>
+
+            <div class="flex items-center gap-4 md:hidden">
+                <button onclick="toggleMobileMenuDrawer()" class="p-2.5 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 rounded-xl hover:text-brand-500 transition-all focus:outline-none" aria-label="Toggle Navigation Tray">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-16 6h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu-drawer" class="hidden absolute left-0 right-0 top-full z-50 w-full bg-white dark:bg-luxury-900 border-b border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4 shadow-2xl transition-all duration-200">
+            <span class="text-[9px] font-mono font-bold tracking-[0.2em] text-slate-400 uppercase border-b border-slate-100 dark:border-slate-800 pb-2">// Corporate Identity</span>
+            <a href="index.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">01. Boutique Marketplace</a>
+            <a href="index-niche.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">02. Sitter Registry Portal</a>
+            <hr class="border-slate-200/60 dark:border-slate-800/60">
+            <a href="about.html" class="text-xs font-bold uppercase tracking-wider text-brand-500">The Experience</a>
+            <a href="services.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Services Directory</a>
+            <a href="blog.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Editorial Journal</a>
+            <a href="contact.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Contact</a>
+            <a href="pricing.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-brand-500 transition-colors">Tariff Plans</a>
+            <hr class="border-slate-200/60 dark:border-slate-800/60">
+        </div>
+    </header>
+
+    <main>
+        <section class="relative py-24 lg:py-32 overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-100 via-slate-50 to-slate-50 dark:from-slate-900 dark:via-luxury-950 dark:to-luxury-950">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8 text-center relative z-10">
+                <span class="inline-flex items-center rounded-full bg-brand-500/10 border border-brand-500/20 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-600 dark:text-brand-500 uppercase mb-8">
+                    // THE INTELLECTUAL STANDARD
+                </span>
+                <h1 class="font-serif text-5xl font-normal tracking-tight text-slate-900 dark:text-white sm:text-7xl max-w-4xl mx-auto leading-tight">
+                    Redefining trust parameters in <br><span class="italic font-light text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-amber-600">residential care curation.</span>
+                </h1>
+                <p class="mt-8 text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
+                    Paws & Pads was established to discard unvetted directory systems, creating an elite hospitality collective where homeowners depart with confidence and pets thrive in their native environments.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white dark:bg-luxury-950 border-t border-slate-200/60 dark:border-slate-800/60">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8">
+                <div class="max-w-3xl mb-16">
+                    <span class="text-[10px] font-bold tracking-widest text-brand-500 uppercase block mb-3">// HISTORICAL MATRIX</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-light text-slate-900 dark:text-white">Our Evolutionary Path</h2>
+                </div>
+
+                <div class="space-y-12 max-w-4xl border-l border-slate-200 dark:border-slate-800 pl-8 relative ml-4">
+                    <div class="relative group">
+                        <div class="absolute -left-[37px] top-1.5 w-4 h-4 bg-white dark:bg-luxury-950 border-2 border-brand-500 rounded-full group-hover:bg-brand-500 transition-colors"></div>
+                        <span class="font-mono text-xs font-bold text-brand-500 tracking-wider">2023 &bull; Origin Allocation</span>
+                        <h3 class="font-serif text-xl font-medium text-slate-900 dark:text-white mt-1">Foundation of the Escrow Protection Loop</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed mt-2 max-w-2xl">
+                            Paws & Pads launches an experimental close-proximity security registry, matching vetted veterinary technicians directly with high-security smart homes in London.
+                        </p>
+                    </div>
+
+                    <div class="relative group">
+                        <div class="absolute -left-[37px] top-1.5 w-4 h-4 bg-white dark:bg-luxury-950 border-2 border-brand-500 rounded-full group-hover:bg-brand-500 transition-colors"></div>
+                        <span class="font-mono text-xs font-bold text-brand-500 tracking-wider">2025 &bull; Global Expansion</span>
+                        <h3 class="font-serif text-xl font-medium text-slate-900 dark:text-white mt-1">100% Identity Verification Ingestion</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed mt-2 max-w-2xl">
+                            Integrating advanced, decentralized multi-factor screening procedures to guarantee absolute verification metrics across every active sitter application node.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-slate-50 dark:bg-luxury-900/30 border-t border-slate-200/60 dark:border-slate-800/60">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-20">
+                    <span class="text-[10px] font-bold tracking-widest text-brand-500 uppercase block mb-3">// CARE DIRECTORS</span>
+                    <h2 class="font-serif text-4xl font-light text-slate-900 dark:text-white">The Elite Coordination Group</h2>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 font-light mt-4 max-w-md mx-auto">
+                        Meet the hospitality strategists and veterinary compliance advisors managing our verified network streams.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white dark:bg-luxury-900 border border-slate-200/60 dark:border-slate-800/60 rounded-[2rem] p-6 text-center shadow-sm group hover:border-brand-500/40 transition-all duration-300">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&h=300&q=80" alt="Eleanor Vance" class="w-24 h-24 rounded-full object-cover mx-auto ring-4 ring-slate-100 dark:ring-slate-800 group-hover:scale-105 transition-transform duration-300">
+                        <h3 class="font-serif text-xl font-medium text-slate-900 dark:text-white mt-6">Eleanor Vance</h3>
+                        <p class="text-[10px] font-bold text-brand-500 uppercase tracking-widest mt-1">Founder & Managing Director</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed mt-4">
+                            Former hospitality coordinator directing network strategy and elite user verification rules.
+                        </p>
+                    </div>
+
+                    <div class="bg-white dark:bg-luxury-900 border border-slate-200/60 dark:border-slate-800/60 rounded-[2rem] p-6 text-center shadow-sm group hover:border-brand-500/40 transition-all duration-300">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&h=300&q=80" alt="Dr. Raymond Cross" class="w-24 h-24 rounded-full object-cover mx-auto ring-4 ring-slate-100 dark:ring-slate-800 group-hover:scale-105 transition-transform duration-300">
+                        <h3 class="font-serif text-xl font-medium text-slate-900 dark:text-white mt-6">Dr. Raymond Cross</h3>
+                        <p class="text-[10px] font-bold text-brand-500 uppercase tracking-widest mt-1">Chief Veterinary Officer</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed mt-4">
+                            Oversees compliance protocols, clinical care guidelines, and emergency triage framework routing.
+                        </p>
+                    </div>
+
+                    <div class="bg-white dark:bg-luxury-900 border border-slate-200/60 dark:border-slate-800/60 rounded-[2rem] p-6 text-center shadow-sm group hover:border-brand-500/40 transition-all duration-300">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&h=300&q=80" alt="Clara Sterling" class="w-24 h-24 rounded-full object-cover mx-auto ring-4 ring-slate-100 dark:ring-slate-800 group-hover:scale-105 transition-transform duration-300">
+                        <h3 class="font-serif text-xl font-medium text-slate-900 dark:text-white mt-6">Clara Sterling</h3>
+                        <p class="text-[10px] font-bold text-brand-500 uppercase tracking-widest mt-1">Head of Estate Operations</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed mt-4">
+                            Manages high-security smart home guidelines and residential client verification loops.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white dark:bg-luxury-950 border-t border-slate-200/60 dark:border-slate-800/60 relative overflow-hidden">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <span class="text-[10px] font-bold tracking-[0.25em] text-brand-500 uppercase bg-brand-500/10 px-4 py-1.5 rounded-full border border-brand-500/20">// REALTIME ENDORSEMENTS</span>
+                    <h2 class="font-serif text-4xl font-light text-slate-900 dark:text-white mt-6">A Legacy of Assured Care</h2>
+                </div>
+
+                <div class="max-w-3xl mx-auto bg-slate-50 dark:bg-luxury-900/60 border border-slate-200/80 dark:border-slate-800/80 rounded-[2.5rem] p-10 text-center relative group">
+                    <div class="text-brand-500 font-serif text-7xl opacity-20 absolute top-4 left-8 pointer-events-none">“</div>
+                    <p class="text-base text-slate-700 dark:text-slate-300 font-light leading-relaxed italic relative z-10">
+                        "The absolute gold standard of property management. Leaving our smart estate and prize-winning Persians with Paws & Pads handlers is the only way we travel now. Meticulous, secure, and completely unmatched."
+                    </p>
+                    <div class="mt-8 flex flex-col items-center justify-center">
+                        <h4 class="text-sm font-bold tracking-wide text-slate-900 dark:text-white font-sans">Lady Catherine Sterling</h4>
+                        <p class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 mt-1">Manor Owner & Client member</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-200/60 dark:border-slate-800/60 bg-white dark:bg-luxury-950 pt-16 pb-12 text-xs font-sans tracking-wide transition-colors duration-300">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-200/60 dark:border-slate-800/60">
+                <div class="md:col-span-4 space-y-4">
+                    <a href="index.html" class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white font-sans">
+                        Paws<span class="text-brand-500">&</span>Pads<span class="text-brand-500">.</span>
+                    </a>
+                    <p class="text-slate-500 dark:text-slate-400 font-light leading-relaxed max-w-sm">
+                        An elite, semantic multipurpose framework engineered to streamline conversion-optimized house sitting and pet boarding allocations.
+                    </p>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Variants</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="index.html" class="hover:text-brand-500 transition-colors">Boutique Landing</a></li>
+                        <li><a href="index-niche.html" class="hover:text-brand-500 transition-colors">Sitter Portal</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Company</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="about.html" class="hover:text-brand-500 transition-colors">The Experience</a></li>
+                        <li><a href="services.html" class="hover:text-brand-500 transition-colors">Core Services</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Utility Gates</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="login.html" class="hover:text-brand-500 transition-colors">Identity Gate</a></li>
+                        <li><a href="404.html" class="hover:text-brand-500 transition-colors">404 Loop</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 space-y-3">
+                    <h4 class="text-[10px] font-bold tracking-[0.2em] text-slate-400 dark:text-slate-500 uppercase font-mono">Control Desk</h4>
+                    <ul class="space-y-2 font-light text-slate-600 dark:text-slate-400">
+                        <li><a href="admin-dashboard.html" class="inline-block text-[11px] font-bold tracking-wider uppercase text-brand-500 transition-colors">Admin Console &rarr;</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-400 dark:text-slate-600 font-mono text-[11px] tracking-wider">
+                <p>&copy; 2026 Paws & Pads Network Layer. Verified Security Escrows Complete.</p>
+                <p class="uppercase font-semibold text-[10px] tracking-[0.15em] text-slate-300 dark:text-slate-700">PCI-DSS Secure Escrows &bull; W3C Markup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

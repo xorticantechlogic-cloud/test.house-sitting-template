@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Pads | Premium HTML Template Documentation</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { 50: '#fdf8f2', 500: '#d97706', 600: '#b45309', 950: '#030712' },
+                        luxury: { 900: '#0b0f19', 950: '#030712' }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 dark:bg-luxury-950 text-slate-800 dark:text-slate-100 font-sans antialiased flex h-screen overflow-hidden transition-colors duration-300">
+
+    <aside class="w-64 bg-white dark:bg-luxury-900 border-r border-slate-200 dark:border-slate-800 flex flex-col hidden md:flex shrink-0 overflow-y-auto">
+        <div class="p-6 border-b border-slate-100 dark:border-slate-800">
+            <span class="font-extrabold tracking-tight text-lg text-slate-900 dark:text-white">Paws<span class="text-brand-500">&</span>Pads</span>
+            <span class="text-[9px] block text-slate-400 font-mono mt-1 uppercase tracking-wider">Docs &bull; Version 1.0</span>
+        </div>
+        <nav class="p-6 space-y-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+            <a href="#doc-welcome" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">👋 Welcome</a>
+            <a href="#doc-structure" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">📁 File Structure</a>
+            <a href="#doc-styles" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">🎨 Theming & Dark Mode</a>
+            <a href="#doc-rtl" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">🌐 RTL Compatibility</a>
+            <a href="#doc-dashboard" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">📊 Admin Dashboard</a>
+            <a href="#doc-standards" class="block px-4 py-2.5 hover:bg-slate-50 dark:hover:bg-luxury-950 rounded-xl hover:text-brand-500 transition-all">🛡️ Code Standards</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 overflow-y-auto p-8 sm:p-12 space-y-16 max-w-4xl scroll-mt-20">
+
+        <section id="doc-welcome" class="space-y-4">
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Template Documentation</h1>
+            <p class="text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+                Thank you for acquiring the <strong>Paws & Pads Premium House Sitting & Pet Boarding Network Layout Package</strong>. This handbook will guide you completely through modifying code tokens, configuring RTL multi-regional scripts, and understanding the integrated frontend interactive engines.
+            </p>
+            <div class="p-4 bg-amber-500/10 border border-brand-500/20 text-brand-600 dark:text-brand-500 rounded-xl text-xs leading-relaxed font-medium">
+                📢 <strong>Marketplace Author Note:</strong> This template uses 100% standard CSS/JS configurations alongside clean semantic structures. No NPM setup or complex compiler commands are required to edit the asset elements natively.
+            </div>
+        </section>
+
+        <section id="doc-structure" class="space-y-4">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">1. Core Folder Directory Tree Blueprint</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 font-light">Ensure your local environment preserves this layout allocation map exactly:</p>
+            <pre class="bg-slate-900 text-slate-300 text-xs font-mono p-6 rounded-2xl overflow-x-auto shadow-inner leading-relaxed">
+paws-and-pads/
+├── assets/
+│   ├── css/
+│   │   ├── style.css       &lt;!-- Main custom Light layout rules --&gt;
+│   │   ├── dark-mode.css   &lt;!-- Dark theme override layout tokens --&gt;
+│   │   └── rtl.css         &lt;!-- Cross-regional flip adjustments --&gt;
+│   ├── js/
+│   │   └── main.js         &lt;!-- Mobile nav bar toggles &amp; direction filters --&gt;
+│   ├── images/
+│   └── fonts/
+├── pages/
+│   ├── index.html          &lt;!-- Home Page 1: General Marketplace --&gt;
+│   ├── index-niche.html    &lt;!-- Home Page 2: Sitter Registry Portal --&gt;
+│   ├── about.html          &lt;!-- Team, Mission, &amp; Timeline History --&gt;
+│   ├── services.html       &lt;!-- Switchable Grid / List Service Index --&gt;
+│   ├── service-details.html&lt;!-- In-depth descriptions, Pricing, FAQs --&gt;
+│   ├── blog.html           &lt;!-- Searchable / Filterable Post Board --&gt;
+│   ├── blog-details.html   &lt;!-- Full Post Interface with Sidebar --&gt;
+│   ├── contact.html        │   ├── pricing.html        &lt;!-- Tariff comparisons &amp; period switch --&gt;
+│   ├── login.html          &lt;!-- Secure Identity Access Hub gate --&gt;
+│   ├── register.html       &lt;!-- Network application onboarding portal --&gt;
+│   └── 404.html            &lt;!-- Route missing exception boundary handler --&gt;
+└── documentation/
+    └── index.html          &lt;!-- This guide file --&gt;</pre>
+        </section>
+
+        <section id="doc-styles" class="space-y-4">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">2. Managing Light/Dark Color Mode Configurations</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+                The global styling framework uses nested standard CSS custom variables mapping colors instantly based on structural utility rules attached directly onto the root <code>&lt;html&gt;</code> DOM node.
+            </p>
+            <div class="bg-white dark:bg-luxury-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-4 text-xs font-light">
+                <p>To declare default color presets, modify code parameters directly within your CSS framework folders:</p>
+                <code class="block font-mono bg-slate-100 dark:bg-luxury-950 p-3 rounded-xl text-slate-600 dark:text-slate-400">/* Light Mode Tokens inside assets/css/style.css */<br>:root { --bg-primary: #f8fafc; --text-main: #0f172a; }</code>
+                <code class="block font-mono bg-slate-100 dark:bg-luxury-950 p-3 rounded-xl text-slate-600 dark:text-slate-400">/* Dark Mode Overrides inside assets/css/dark-mode.css */<br>html.dark { --bg-primary: #020617; --text-main: #f8fafc; }</code>
+            </div>
+        </section>
+
+        <section id="doc-rtl" class="space-y-4">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">3. RTL Layout Orientation Flips</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+                This theme provides instant orientation support for international language markets (such as Arabic or Hebrew). The template controller panel at the bottom right flips directional rules dynamically by tracking direction attributes.
+            </p>
+            <div class="p-5 bg-slate-900 text-white rounded-xl text-xs space-y-2 font-mono">
+                <p class="text-slate-500">// Native direction layout trigger configuration handle:</p>
+                <p>&lt;html lang="en" dir="rtl"&gt; </p>
+                <p>&lt;html lang="en" dir="ltr"&gt; </p>
+            </div>
+        </section>
+
+        <section id="doc-dashboard" class="space-y-4">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">4. Zero-Dashboard Realistic Functional System Simulations</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+                The <code>pages/admin-dashboard.html</code> file uses custom JavaScript to mimic complex backend interactions completely on the client side, removing unnecessary setup steps for buyers.
+            </p>
+            <ul class="list-disc list-inside text-xs text-slate-600 dark:text-slate-400 space-y-2 font-light">
+                <li><strong>Multi-Tab Navigation:</strong> Changes structural workspace states cleanly via functional block switches without reloading the page.</li>
+                <li><strong>Encrypted Chat Simulator:</strong> Automatically routes input values onto screens and schedules a mock delayed reply message from server targets after 1000ms.</li>
+            </ul>
+        </section>
+
+        <section id="doc-standards" class="space-y-4 pb-12">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">5. Product Coding Quality Disclosures</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-light">
+                <div class="p-5 bg-white dark:bg-luxury-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">HTML5 &amp; SEO Standards</h4>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Prisinte semantic element markers utilizing clear document headings hierarchy maps natively optimized for crawlers visibility rules.</p>
+                </div>
+                <div class="p-5 bg-white dark:bg-luxury-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">Performance Standards</h4>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Zero heavy external tracking script dependencies ensuring your platform retains light payload properties and maximum speed metrics scores.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
